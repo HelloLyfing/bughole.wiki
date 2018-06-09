@@ -7,7 +7,11 @@ Before we continue this tutorial, please make sure that you have cloned this pro
 
 ```
 cd /tmp && git clone https://github.com/HelloLyfing/bughole.git
+```
 
+## 1. Start bughole agent
+
+```
 # start bughole agent in background
 python /tmp/bughole/src/python_agent/agent.py > /tmp/bughole-agent.log 2>&1 & 
 
@@ -15,7 +19,8 @@ python /tmp/bughole/src/python_agent/agent.py > /tmp/bughole-agent.log 2>&1 &
 curl http://127.0.0.1:21734 # which should return "OK(ver:1.0)"
 ```
 
-## 2. Add bughole webapp in nginx. Copy below config into nginx config
+## 2. Add bughole webapp in nginx
+Copy below config into nginx config
 
 ```
 server {
